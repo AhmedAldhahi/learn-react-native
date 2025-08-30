@@ -1,11 +1,25 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { useState } from 'react';
+import { Button, StyleSheet, Text, View } from 'react-native';
+import { Greeting } from './components/Greeting';
+import { UserCard } from './components/UserCard';
+import { Card } from './components/Card';
+import { ProfileHeader } from './components/ProfileHeader';
+
 
 export default function App() {
+  const [count, setCount] = useState(0);
+  const [show, setShow] = useState(false);
+
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+      {/* <Greeting name='Ahmed'/> */}
+      {/* <UserCard name='speedy' role='SE' showDetails={show} /> */}
+      {/* <Button title='showDetails' onPress={()=> setShow(!show)}/> */}
+      {/* <Text> Count: {count}</Text> */}
+      {/* <Button title='Increase' onPress={()=>setCount(c => c + 1)}/> */}
+      {/* <Card/> */}
+      <ProfileHeader />
+     
     </View>
   );
 }
